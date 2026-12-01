@@ -174,7 +174,7 @@ def ejecutar_pipeline_coliseo(pregunta, api_key, callback_progreso=None):
             f"Eres el Administrador de Datos. Organiza, procesa y cruza de forma matemática la información estadística entregada, buscando patrones de valor. {regla_no_totals}"
         )
         f_llam = executor.submit(
-            consultar_ia, "google/gemini-2.5-pro", f"{pregunta}\n\n{regla_no_totals}", api_key,
+            consultar_ia, "google/gemini-4-argon", f"{pregunta}\n\n{regla_no_totals}", api_key,
             f"Eres el Generalista Deportivo. Ofrece una perspectiva situacional rápida y directa sobre el enfrentamiento o escenario planteado. {regla_no_totals}"
         )
 
@@ -210,7 +210,7 @@ def ejecutar_pipeline_coliseo(pregunta, api_key, callback_progreso=None):
             f"Eres Grok. Evalúa las variables intangibles, el factor de localía, motivación o comportamiento reciente en la disciplina analizada. {regla_no_totals}"
         )
         f_gem = executor.submit(
-            consultar_ia, "google/gemini-2.5-pro", prompt_debate, api_key,
+            consultar_ia, "google/gemini-4-argon", prompt_debate, api_key,
             f"Eres Gemini. Procesa todo el volumen masivo de argumentos anteriores para estructurar un panorama contextual completo del evento. {regla_no_totals}"
         )
 
