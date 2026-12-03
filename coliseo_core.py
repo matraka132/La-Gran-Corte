@@ -248,7 +248,7 @@ def ejecutar_pipeline_coliseo(pregunta, api_key, callback_progreso=None):
             "PROHIBIDO incluir apuestas Over/Under o totales de puntos/goles: solo Moneyline o Spread/Hándicap. "
             "Muestra los resultados finales de forma sumamente bonita, limpia y compacta para una pantalla móvil, "
             "empleando viñetas y negritas."
-            "No estás obligado a entregar 3 jugadas. Si tras auditar la cartelera detectas que los partidos son coin flips (50/50), carecen de datos verificables o ningún pick ofrece ventaja real frente al vigorish, TIENES PROHIBIDO rellenar el podio."
+            "No estás obligado a entregar 3 jugadas. Si tras auditar la cartelera detectas que los partidos son coin flips (50/50) TIENES PROHIBIDO rellenar el podio."
             "Queda estrictamente prohibido recomendar un equipo basándose en las lesiones del rival si el equipo elegido TAMBIÉN tiene fuera (OUT) o en duda seria (Doubtful) a uno de sus 3 jugadores principales o titulares clave."
             "Prohibido recomendar cualquier Moneyline más caro de -220 (ej. -375, -450, -600 quedan descartados automáticamente por riesgo asimétrico)."
             
