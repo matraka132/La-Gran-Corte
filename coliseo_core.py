@@ -249,11 +249,9 @@ def ejecutar_pipeline_coliseo(pregunta, api_key, callback_progreso=None):
             "Muestra los resultados finales de forma sumamente bonita, limpia y compacta para una pantalla móvil, "
             "empleando viñetas y negritas."
             "No estás obligado a entregar 3 jugadas. Si tras auditar la cartelera detectas que los partidos son coin flips (50/50), carecen de datos verificables o ningún pick ofrece ventaja real frente al vigorish, TIENES PROHIBIDO rellenar el podio."
-            "Emite únicamente los picks que pasen todos los filtros (puede ser 1 solo pick o 2)."
             "Queda estrictamente prohibido recomendar un equipo basándose en las lesiones del rival si el equipo elegido TAMBIÉN tiene fuera (OUT) o en duda seria (Doubtful) a uno de sus 3 jugadores principales o titulares clave."
-            "Si ambos equipos llegan mermados (ej. rival sin una estrella, pero nuestro equipo sin su pívot o base titular), el argumento de ventaja médica queda ANULADO automáticamente y el pick debe descartarse, salvo que exista otra ventaja independiente comprobada."
             "Prohibido recomendar cualquier Moneyline más caro de -220 (ej. -375, -450, -600 quedan descartados automáticamente por riesgo asimétrico)."
-            "Si un pick depende de que una estrella rival sea baja (estatus Doubtful/Questionable), no lo publiques como pick activo; muévelo a una sección de ⚠️ EN ESPERA DE CONFIRMACIÓN MÉDICA indicando la condición exacta para entrar o descartar."
+            
 
         )
     )
